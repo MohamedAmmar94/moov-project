@@ -146,6 +146,60 @@ My work focused on backend development, integrations, platform workflows, and pr
 - Focused on maintainable business logic and application structure.
 
 ---
+## Key Technical Challenges & Solutions
+
+### 1. Building Relevant AI-Powered Recommendations
+
+**Challenge:**  
+Matching users' personal goals with relevant content across a large and diverse library of books, articles, audiobooks, videos, meditations, and podcasts.
+
+**Solution:**  
+Designed a hybrid AI recommendation pipeline:
+- Generated embeddings using Gemini to represent goals and content semantically.
+- Used vector search to retrieve relevant candidate content.
+- Applied LLM-based evaluation using Gemini and OpenAI to assess each goal-content pair and generate a relevance score (0–100).
+- Ranked the results to provide personalized content recommendations.
+
+### 2. Integrating Multiple Subscription Providers
+
+**Challenge:**  
+Supporting subscriptions and payments across different platforms, including web and mobile applications.
+
+**Solution:**  
+Integrated multiple payment providers:
+- Stripe for web payments.
+- Google Play for Android subscriptions.
+- Apple App Store for iOS subscriptions.
+
+This enabled users to access premium content and services through their preferred platform.
+
+### 3. Automating Background Processes
+
+**Challenge:**  
+Handling recurring tasks and user engagement activities without slowing down the main application experience.
+
+**Solution:**  
+Leveraged Laravel Queues and scheduled jobs to handle background operations, including:
+- Daily tasks and notifications.
+- Scheduled content-related operations.
+- User engagement reminders for inactive users.
+- Automated notification delivery.
+
+### 4. Improving Application Performance
+
+**Challenge:**  
+Maintaining a responsive experience while handling multiple content modules, user interactions, and API requests.
+
+**Solution:**  
+Used Redis caching and backend optimization techniques to improve response times and reduce unnecessary processing.
+
+### 5. Ensuring Backend Reliability
+
+**Challenge:**  
+Maintaining application stability as business features and backend complexity increased.
+
+**Solution:**  
+Implemented automated Unit and Feature Tests to validate business logic, API behavior, and critical application workflows.
 
 ## Technology Stack
 
@@ -158,7 +212,7 @@ My work focused on backend development, integrations, platform workflows, and pr
 | Payments | Stripe, Google Play, Apple App Store |
 | Cache & Queues | Redis, Laravel Queues |
 | Notifications | Firebase Cloud Messaging, Email |
-| Admin UI | Laravel Blade, Vite |
+| Admin UI | Laravel Blade, Quickadimnpanel |
 | Media | Spatie Media Library |
 | Exports | Laravel Excel |
 | Testing | PHPUnit |
